@@ -1,0 +1,1 @@
+rule,account,ip,window_start_utc,window_end_utc,failed_attempts,distinct_accounts,failure_rate_pct,source_rows
